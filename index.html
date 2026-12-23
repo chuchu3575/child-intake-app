@@ -68,7 +68,7 @@ padding:22px 22px 20px;cursor:pointer;font:inherit;color:inherit;transition:bord
   </div>
   <p class="foot">입력한 상담 내용은 이 기기 화면에만 있고 서버로 전송되지 않습니다.<br>
   한 번 열어 두면 인터넷이 없어도 실행됩니다. 상담 화면에서 뒤로 가기를 누르면 이 선택 화면으로 돌아옵니다.<br>
-  <span class="ver" id="ver"></span></p>
+  <span class="ver" id="ver"></span> · <a href="privacy.html" style="color:inherit">개인정보처리방침</a></p>
 </div>
 <script>
 (function(){
@@ -87,7 +87,7 @@ padding:22px 22px 20px;cursor:pointer;font:inherit;color:inherit;transition:bord
   if('serviceWorker' in navigator){
     window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
   }
-  document.getElementById('ver').textContent='앱 버전 2612231623';
+  document.getElementById('ver').textContent='앱 버전 2612231650';
 })();
 </script>
 </body>
